@@ -1,0 +1,273 @@
+:root {
+  --primary-color: #9a4b7b;
+  --primary-color-dark: #782a59;
+  --text-dark: #333333;
+  --white: #fff;
+  --max-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar-container {
+  padding: 1rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--primary-color);
+  position: relative;
+ 
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  
+ 
+ 
+}
+
+img {
+  display: flex;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav {
+  position: fixed;
+  isolation: isolate;
+  width: 100%;
+  z-index: 9;
+  padding-bottom:0 ;
+  object-fit: contain;
+}
+
+
+.navbar-logos {
+  background: var(--primary-color);
+  width: 100%;
+  align-content: center;
+  justify-content: space-between;
+  padding: 1rem;
+  display: flex;
+}
+
+.navbar-logos a img {
+  max-width: 100%;
+  height: 30px;
+}
+
+.menu-btn {
+  width: 1.5rem;
+  color: var(--white);
+  cursor: pointer;
+  padding-right: 2rem;
+}
+
+.navbar-items {
+  position: absolute;
+ 
+ 
+  bottom: 0; 
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: var(--primary-color);
+  transition: transform 0.5s;
+  z-index: -1;
+
+}
+.navbar-items a{
+  font-weight: 500;
+  color: var(--white);
+  white-space: nowrap;
+}
+
+
+.navbar-items.open {
+  transform: translateY(100%);
+}
+
+
+header{
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 0;
+  display: grid;
+  
+}
+.header-image{
+  overflow: hidden;
+}
+
+.header-image img{
+  margin-inline: auto;
+  max-width: 700px;
+
+}
+.header-content h2{
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-align: center;
+}
+
+.header-content h1{
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight:800 ;
+
+  color: var(--text-dark);
+  text-align: center;
+
+}
+
+.header-content p{
+  margin-bottom: 2rem;
+  font-weight: 500;
+  line-height: 1.75rem;
+  color: var(--text-dark);
+  text-align: center;
+}
+
+.header-btn{
+  margin-bottom: 5rem;
+  text-align: center;
+}
+
+.header-btn button{
+  padding: 1rem 1.5em;
+  outline: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--white);
+  background-color: var(--primary-color);
+  border-radius: 5rem;
+  transition: 0.3s;
+  cursor: pointer;
+
+}
+
+.header-btn button:hover{
+  background-color: var(--primary-color-dark);
+}
+.header-socials{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+}
+
+.header-socials a{
+  padding: 8px 10px;
+  font-size: 1.5rem;
+  color: var(--white);
+  background-color: var(--primary-color);
+  border-radius: 100%;
+}
+
+.header-socials a:hover{
+  background-color: var(--primary-color-dark
+  
+  );
+}
+
+
+
+@media (width>768px) {
+  nav{
+    position: static;
+    padding: 2rem 1rem 1rem;
+    max-width:var(--max-width);
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .navbar-container{
+    padding:0 ;
+    background-color: transparent;
+
+  }
+  .navbar-logos{
+    background: transparent;
+  }
+  .navbar-logos a img{
+    max-width: 125px;
+    
+  }
+
+  .navbar-logos.dark-logo{
+    display: flex;
+
+  }
+
+  .navbar-logos.white-logo{
+    display: none;
+  }
+  .menu-btn{
+    display: none;
+  }
+
+  .navbar-items{
+    position: static;
+    width: fit-content;
+    padding: 0;
+    flex-direction: row;
+    background-color: transparent;
+    transform: none;
+
+  }
+
+  .navbar-items a{
+    font-weight: 600;
+    color: var(--text-dark);
+
+
+  }
+
+  .navbar-items a:hover{
+    color: var(--primary-color);
+  }
+
+  header{
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+  }
+
+  .header-content{
+    grid-area: 1/1/2/2;
+  }
+
+  .header-content :is(h2, h1, p,.hesder-btn){
+    text-align: left;
+
+  }
+  
+  .header-socials {
+    
+    justify-content: flex-start;
+  }
+  
+  
+}
